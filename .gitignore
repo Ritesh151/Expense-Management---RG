@@ -1,0 +1,81 @@
+# =========================
+# Environments & Secrets
+# =========================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.*.example
+!**/.env.example
+!**/.env.*.example
+*.pem
+*.key
+*.crt
+
+# =========================
+# Python / Backend
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# =========================
+# Node / Next.js / Frontend
+# =========================
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.nyc_output/
+.vitest/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# Testing & Browser Artifacts
+# =========================
+playwright-report/
+test-results/
+.playwright-mcp/
+
+# =========================
+# Private Uploads & Storage
+# =========================
+private_uploads/
+uploads/
+
+# =========================
+# Logs & Temp Files
+# =========================
+logs/
+*.log
+*.tmp
+*.bak
+
+# =========================
+# IDE & OS
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
