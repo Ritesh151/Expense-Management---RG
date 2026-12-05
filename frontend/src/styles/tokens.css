@@ -1,0 +1,47 @@
+:root {
+  /* Backgrounds */
+  --bg-main: #f8f7f3;
+  --bg-secondary: #f2f0ea;
+  --bg-surface: #ffffff;
+  --bg-ivory: #fbfbf9;
+
+  /* Text */
+  --text-primary: #242722;
+  --text-secondary: #777970;
+  --text-muted: #a3a49d;
+  --text-inverse: #ffffff;
+
+  /* Borders */
+  --border-default: #eae8e1;
+  --border-strong: #dddad1;
+
+  /* Brand Accent */
+  --accent-primary: #577a62;
+  --accent-primary-hover: #466850;
+  --accent-soft-green: #eaf1e9;
+
+  /* Financial Semantics */
+  --semantic-income: #548466;
+  --semantic-income-bg: #eaf1e9;
+  --semantic-expense: #b96b65;
+  --semantic-expense-bg: #f9eceb;
+  --semantic-warning: #c69a50;
+  --semantic-warning-bg: #faf3e6;
+  --semantic-info: #718ba8;
+  --semantic-info-bg: #edf2f7;
+
+  /* Elevation & Shadows */
+  --shadow-xs: 0 1px 2px rgba(36, 39, 34, 0.04);
+  --shadow-sm: 0 1px 3px rgba(36, 39, 34, 0.05), 0 4px 12px rgba(36, 39, 34, 0.03);
+  --shadow-md: 0 4px 16px rgba(36, 39, 34, 0.07), 0 1px 4px rgba(36, 39, 34, 0.04);
+  --shadow-lg: 0 12px 32px rgba(36, 39, 34, 0.1), 0 2px 8px rgba(36, 39, 34, 0.04);
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--accent-primary);
+}

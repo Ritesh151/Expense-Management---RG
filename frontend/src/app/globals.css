@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/typography.css";
+@import "../styles/animations.css";
+
+@theme inline {
+  --color-bg-main: var(--bg-main);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-ivory: var(--bg-ivory);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-border-default: var(--border-default);
+  --color-border-strong: var(--border-strong);
+
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-primary-hover: var(--accent-primary-hover);
+  --color-accent-soft-green: var(--accent-soft-green);
+
+  --color-income: var(--semantic-income);
+  --color-income-bg: var(--semantic-income-bg);
+  --color-expense: var(--semantic-expense);
+  --color-expense-bg: var(--semantic-expense-bg);
+  --color-warning: var(--semantic-warning);
+  --color-warning-bg: var(--semantic-warning-bg);
+  --color-info: var(--semantic-info);
+  --color-info-bg: var(--semantic-info-bg);
+
+  --font-sans: var(--font-geist-sans), var(--font-noto-gujarati);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), var(--font-noto-gujarati), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
